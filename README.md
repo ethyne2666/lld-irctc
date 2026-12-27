@@ -44,13 +44,13 @@ The entire system must be implemented in Java without a database or graphical us
 ## 📋 Problem Statement
 
 <p align="center">
-  <img src="./Screenshot%202026-12-27%20222742.png" width="100%" alt="IRCTC LLD Problem Statement">
+  <img src="./images/Screenshot%202026-12-27%20222742.png" width="100%" alt="IRCTC LLD Problem Statement">
 </p>
 
 ## 🎯 Design Decisions and Test Scenarios
 
 <p align="center">
-  <img src="./Screenshot%202026-12-27%20223038.png" width="100%" alt="Design Decisions, Test Scenarios and BitSet">
+  <img src="./images/Screenshot%202026-12-27%20223038.png" width="100%" alt="Design Decisions, Test Scenarios and BitSet">
 </p>
 
 ---
