@@ -4,12 +4,6 @@
 
 ### Low-Level Design (LLD) using Java
 
-![Java](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=java)
-![LLD](https://img.shields.io/badge/Design-Low%20Level%20Design-blue?style=for-the-badge)
-![DSA](https://img.shields.io/badge/DSA-BitSet-green?style=for-the-badge)
-![Storage](https://img.shields.io/badge/Storage-In%20Memory-purple?style=for-the-badge)
-![Patterns](https://img.shields.io/badge/Design%20Patterns-Strategy%20%7C%20Builder%20%7C%20Singleton-red?style=for-the-badge)
-
 **An in-memory railway reservation system inspired by IRCTC, built to demonstrate object-oriented programming, design patterns, segment-based seat allocation and concurrency handling.**
 
 </div>
