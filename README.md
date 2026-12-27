@@ -47,16 +47,16 @@ The system should allow users to search for trains, check seat availability, boo
 
 The entire system must be implemented in Java without a database or graphical user interface.
 
-### Problem Reference
+## 📋 Problem Statement
 
 <p align="center">
-  <img src="assets/problem-statement.webp" width="100%" alt="IRCTC LLD Problem Statement"/>
+  <img src="./Screenshot%202026-12-27%20222742.png" width="100%" alt="IRCTC LLD Problem Statement">
 </p>
 
-### Design Reference
+## 🎯 Design Decisions and Test Scenarios
 
 <p align="center">
-  <img src="assets/design-decisions.webp" width="100%" alt="Design Decisions, Test Scenarios and BitSet"/>
+  <img src="./Screenshot%202026-12-27%20223038.png" width="100%" alt="Design Decisions, Test Scenarios and BitSet">
 </p>
 
 ---
